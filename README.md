@@ -2,6 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/arXiv-2608.03264-b31b1b.svg)](https://arxiv.org/abs/2608.03264)
 [![Conference](https://img.shields.io/badge/ACM%20MM-2026-0066cc.svg)](https://doi.org/10.1145/3767308.3834908)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-H2S-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/leiyeliu/H2S)
 
 Official implementation of **Hear to See (H2S)**.
 
@@ -153,8 +154,8 @@ Download the AVIS pretrained models from
 [OneDrive](https://1drv.ms/u/c/3c9af704fb61931d/ETDDliQ8zZFGmYxlLVPyi3sBis_fdjX0w8mJhyQnYVSdXA?e=Wt7pUb)
 and place the files required by the selected configuration in `pre_models/`:
 
-H2S model weights used for evaluation belong in `checkpoints/`. Their download
-links will be added after publication.
+Download the H2S evaluation checkpoints from [Hugging Face](https://huggingface.co/leiyeliu/H2S)
+or use the Google Drive links below. Save the files in `checkpoints/`.
 
 | Backbone  | Visual pretraining |  FSLA |  HOTA |   mAP | Checkpoint                                                                                                  |
 | --------- | -----------------: | ----: | ----: | ----: | ----------------------------------------------------------------------------------------------------------- |
